@@ -7,12 +7,8 @@ const CFG = {
     {src:"foto/f2.jpg",  cap:"Kita di depan cermin",     pos:"50% 45%"},
     {src:"foto/f1.jpg",  cap:"Photobooth kita",          pos:"50% 62%"},
     {src:"foto/f3.jpg",  cap:"Hasil photobooth",         pos:"45% 40%"},
-    {src:"foto/f4.jpg",  cap:"Senyum favoritku",         pos:"60% 40%"},
-    {src:"foto/f7.jpg",  cap:"Cantiknya kebangetan",     pos:"50% 30%"},
     {src:"foto/f9.jpg",  cap:"Ngopi yuk",                pos:"50% 38%"},
     {src:"foto/f8.jpg",  cap:"Gaya santaimu",            pos:"45% 30%"},
-    {src:"foto/f6.jpg",  cap:"Tenang dan cantik",        pos:"45% 40%"},
-    {src:"foto/f10.jpg", cap:"Malam bersamamu",          pos:"55% 35%"},
     {src:"foto/f5.jpg",  cap:"Empat kali lebih manis",   pos:"50% 30%"},
 
     // --- FOTO 11 - 19 ---
