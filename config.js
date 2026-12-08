@@ -54,7 +54,7 @@ const CFG = {
     "Setiap hari bersamamu itu berharga.",
     "Semoga tahun ini lebih baik dari kemarin.",
     "Jangan lupa istirahat dan bahagia ya.",
-    "Aku sayang kamu, hari ini dan seterusnya."
+    "Aku sayang kamu."
   ],
   penutup: ["Selamat Ulang Tahun","Dengan Seluruh Cintaku","Selamanya & Selalu"]
 };
