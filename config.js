@@ -8,8 +8,12 @@ const CFG = {
     {src:"foto/f1.jpg",  cap:"Photobooth kita",          pos:"50% 62%"},
     {src:"foto/f3.jpg",  cap:"Hasil photobooth",         pos:"45% 40%"},
     {src:"foto/f9.jpg",  cap:"Ngopi yuk",                pos:"50% 38%"},
+    {src:"foto/f8.jpg",  cap:"Gaya santaimu",            pos:"45% 30%"},
     {src:"foto/f5.jpg",  cap:"Empat kali lebih manis",   pos:"50% 30%"},
+    {src:"foto/f4.jpg",  cap:"Senyum favoritku",         pos:"60% 40%"},
+    {src:"foto/f6.jpg",  cap:"Tenang dan cantik",        pos:"45% 40%"},
     {src:"foto/f7.jpg",  cap:"Cantiknya kebangetan",     pos:"50% 30%"},
+    {src:"foto/f10.jpg", cap:"Malam bersamamu",          pos:"55% 35%"},
 
     // --- FOTO 11 - 19 ---
     {src:"foto/f11.jpg", cap:"Main sama si kucing",       pos:"50% 65%"},
@@ -22,13 +26,7 @@ const CFG = {
     {src:"foto/f18.jpg", cap:"Makan bareng & kenangan",  pos:"50% 50%"},
     {src:"foto/f19.jpg", cap:"Nonton bareng",            pos:"55% 35%"}
   ],
-  hero: [
-  "foto/f9.jpg",
-  "foto/f8.jpg",
-  "foto/f4.jpg",
-  "foto/f7.jpg",
-  "foto/f5.jpg",
-  "foto/f10.jpg"
+  hero: [3, 4, 6, 8, 5, 9],     // 6 foto solo Mila (kanan tengah: f7.jpg, kiri bawah: f5.jpg) 
   surat: [
     "Selamat ulang tahun yang ke-21, Milee Sayang.",
     "Hari ini kamu resmi 21 tahun. Aku bersyukur sekali bisa ada di sisimu dan ikut merayakan hari yang spesial ini.",
