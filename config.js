@@ -30,7 +30,7 @@ const CFG = {
     "Di umur yang baru ini, doaku sederhana: semoga kamu selalu sehat, bahagia, dilancarkan semua urusan dan cita-citamu, dan dikelilingi orang-orang yang sayang sama kamu.",
     "Semoga di usia 21 ini kamu tumbuh menjadi pribadi yang semakin dewasa, bijaksana, dan kuat dalam menghadapi setiap proses kehidupan. Semoga kamu semakin mengenal dirimu sendiri, bisa mengambil keputusan yang baik, dan selalu punya semangat untuk menjadi versi terbaik dari dirimu.",
     "Kalau ada hari yang terasa berat, ingat ya, kamu nggak pernah sendirian. Aku di sini, dan akan terus ada buat kamu.",
-    "Sekali lagi, selamat ulang tahun, Milee. Aku sayang kamu, hari ini, besok, dan seterusnya.",
+    "Sekali lagi, selamat ulang tahun, Milee. Aku sayang kamu.",
     "Apip"
   ],
   pesan: [
