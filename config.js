@@ -22,7 +22,13 @@ const CFG = {
     {src:"foto/f18.jpg", cap:"Makan bareng & kenangan",  pos:"50% 50%"},
     {src:"foto/f19.jpg", cap:"Nonton bareng",            pos:"55% 35%"}
   ],
-  hero: [3, 4, 6, 8, 5, 9],     // 6 foto solo Mila (kanan tengah: f7.jpg, kiri bawah: f5.jpg) 
+  hero: hero: [
+  "foto/f9.jpg",
+  "foto/f8.jpg",
+  "foto/f4.jpg",
+  "foto/f7.jpg",
+  "foto/f5.jpg",
+  "foto/f10.jpg"
   surat: [
     "Selamat ulang tahun yang ke-21, Milee Sayang.",
     "Hari ini kamu resmi 21 tahun. Aku bersyukur sekali bisa ada di sisimu dan ikut merayakan hari yang spesial ini.",
